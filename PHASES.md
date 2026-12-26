@@ -48,3 +48,18 @@ https://github.com/xiaoyuaizaolian/dsh-go-plugins/releases/tag/v1.0-phase3
 链路健康（网关稳定性可视化）、决定/承诺卡（说过的话不再忘）、
 电量/时段档位（深夜高档白天省档）、长辈模式（一键大字+朗读场景包）。
 → https://github.com/xiaoyuaizaolian/dsh-go-plugins/releases/tag/v1.1-innovation
+
+---
+
+## 第 5 期（生态工具 20 件套，2026-12-26）
+- Release：https://github.com/xiaoyuaizaolian/dsh-go-plugins/releases/tag/v1.2-tools20
+- 20 个 dsh-go 原生插件：发布体检 / 插件体检 / 座位治理 / 密钥体检 / 界面快照 /
+  峰谷行情 / 模型行情榜 / 每日预算 / 一句话日报 / 承诺到期 / 行动项提取 / 提问教练 /
+  会话计时 / 护眼提醒 / 备份提醒 / 剪贴板编年 / 长辈守护 / 报错词典 / 操作速查卡 / 分享卡片
+
+### 第 5 期文案
+一次性开源 20 个 DSH Go 原生生态工具：发布体检、插件体检、座位治理、密钥体检、界面快照、
+峰谷行情、模型行情榜、每日预算、一句话日报、承诺到期、行动项提取、提问教练、
+会话计时、护眼提醒、备份提醒、剪贴板编年、长辈守护、报错词典、操作速查卡、分享卡片。
+全部只读本机数据（或静态内容），不联网、不需要 API Key。
+→ https://github.com/xiaoyuaizaolian/dsh-go-plugins/releases/tag/v1.2-tools20
