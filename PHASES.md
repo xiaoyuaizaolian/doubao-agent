@@ -35,3 +35,16 @@ https://github.com/xiaoyuaizaolian/dsh-go-plugins/releases/tag/v1.0-phase3
 ## 评论区 / 视频底下短宣传（可直接贴）
 1. 「顺手开源了 8 个 dsh-go 原生插件，分 3 期发了：余额 / 效率工具 / 番茄钟&状态&追更，插件市场直接装 → https://github.com/xiaoyuaizaolian/dsh-go-plugins」
 2. 「还做了个手机本地豆包 OpenAI 网关 App，23+ 模型 + 文件/画图/联网/局域网，开源 → https://github.com/xiaoyuaizaolian/doubao-agent」
+
+---
+
+## 第 4 期（创新六件套，2026-12-26）
+- Release：https://github.com/xiaoyuaizaolian/dsh-go-plugins/releases/tag/v1.1-innovation
+- 座位体检 / 成本红绿灯 / 链路健康 / 决定承诺卡 / 电量时段档位 / 长辈模式
+
+### 第 4 期文案
+创新六件套，全是市场里没人做过的方向：
+座位体检（260+ 插件生态的冲突扫描）、成本红绿灯（发送前预估成本 🟢🟡🔴）、
+链路健康（网关稳定性可视化）、决定/承诺卡（说过的话不再忘）、
+电量/时段档位（深夜高档白天省档）、长辈模式（一键大字+朗读场景包）。
+→ https://github.com/xiaoyuaizaolian/dsh-go-plugins/releases/tag/v1.1-innovation
