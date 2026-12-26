@@ -11,6 +11,8 @@ Go 写网关，Java 写 Android 客户端，全部在本机运行，账号 Cooki
 
 **[📥 下载最新版 APK](https://github.com/xiaoyuaizaolian/doubao-agent/releases/latest/download/doubao-agent.apk)** · **[⭐ 点个 Star](https://github.com/xiaoyuaizaolian/doubao-agent/stargazers)**
 
+> **出品**：岚屿工作室（Lanyu Studio）
+
 > **界面致谢**：界面设计与交互风格参考了 WorkBuddy 等开源 AI 助手项目（腾讯开源 Octop/WorkBuddy 生态，MIT），本项目的 Android 界面与网关代码为独立实现，未复制其源码。
 
 ---

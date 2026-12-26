@@ -81,3 +81,7 @@ APK：https://github.com/xiaoyuaizaolian/doubao-agent/releases/latest/download/d
 - 不要写「官方」「字节出品」，明确是非官方开源工具
 - 安装时「未验证 / 开发者未实名认证」是手机厂商 ADV 机制，加一句「点继续安装即可」
 - 强调 Cookie 只存本机、不上传服务器
+
+---
+
+**出品：岚屿工作室（Lanyu Studio）**
