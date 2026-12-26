@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">豆包 Agent</string>
+    <string name="shortcut_new_chat_short">新会话</string>
+    <string name="shortcut_new_chat_long">开始新会话</string>
+    <string name="shortcut_assistant_short">助手</string>
+    <string name="shortcut_assistant_long">打开助手对话</string>
+    <string name="shortcut_draw_short">画图</string>
+    <string name="shortcut_draw_long">让豆包画一张图</string>
+</resources>

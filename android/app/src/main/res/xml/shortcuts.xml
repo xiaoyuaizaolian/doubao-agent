@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="new_chat"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_new_chat_short"
+        android:shortcutLongLabel="@string/shortcut_new_chat_long">
+        <intent
+            android:action="com.doubao2api.agent.ACTION_NEW_CHAT"
+            android:targetPackage="com.doubao2api.agent"
+            android:targetClass="com.doubao2api.agent.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="assistant"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_assistant_short"
+        android:shortcutLongLabel="@string/shortcut_assistant_long">
+        <intent
+            android:action="com.doubao2api.agent.ACTION_ASSISTANT"
+            android:targetPackage="com.doubao2api.agent"
+            android:targetClass="com.doubao2api.agent.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="draw"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_draw_short"
+        android:shortcutLongLabel="@string/shortcut_draw_long">
+        <intent
+            android:action="com.doubao2api.agent.ACTION_DRAW"
+            android:targetPackage="com.doubao2api.agent"
+            android:targetClass="com.doubao2api.agent.MainActivity" />
+    </shortcut>
+</shortcuts>

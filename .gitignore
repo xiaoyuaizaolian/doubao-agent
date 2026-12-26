@@ -1,0 +1,27 @@
+# 构建产物
+build/
+signer-build/
+*.apk
+*.so
+*.dex
+*.class
+*.zip
+
+# 敏感文件（绝不提交）
+*.jks
+*.keystore
+*.pass
+*.pem
+*.key
+config.json
+gateway/config.json
+gateway/models.json
+gateway/*.log
+/root/.doubao-signing/
+/root/.config/doubao-vault/
+
+# 编辑器
+.idea/
+.vscode/
+*.iml
+.DS_Store
