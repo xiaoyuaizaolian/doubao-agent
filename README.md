@@ -57,6 +57,13 @@ Android App (Java, arm64)
    - Base URL：`http://127.0.0.1:7865/v1`
    - API Key：App 首页显示的 `sk-...`
 
+
+## 反馈与交流
+
+- 本项目 Discussions：https://github.com/xiaoyuaizaolian/doubao-agent/discussions
+- 官方 DSH Go Show and tell 介绍帖：https://github.com/ccch1mneyyy/dsh-Go/discussions/4504
+- 插件合集：https://github.com/xiaoyuaizaolian/dsh-go-plugins
+
 ## 致谢与相关项目
 
 本项目站在开源社区的肩膀上，以下项目在协议研究与设计思路上给了重要参考（排名不分先后）：
