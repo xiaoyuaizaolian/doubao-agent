@@ -1,7 +1,15 @@
 # 豆包 Agent（Doubao Agent for Android）
 
+[![Release](https://img.shields.io/github/v/release/xiaoyuaizaolian/doubao-agent?style=flat-square)](https://github.com/xiaoyuaizaolian/doubao-agent/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
+[![Platform: Android](https://img.shields.io/badge/Android-8%2B%20arm64--v8a-blue.svg?style=flat-square)](https://github.com/xiaoyuaizaolian/doubao-agent/releases/latest)
+[![Go](https://img.shields.io/badge/Go-1.22-00ADD8.svg?style=flat-square)](gateway/)
+[![Star](https://img.shields.io/github/stars/xiaoyuaizaolian/doubao-agent?style=flat-square)](https://github.com/xiaoyuaizaolian/doubao-agent/stargazers)
+
 把你的豆包账号变成手机上的 **本地 OpenAI 兼容网关 + AI 助手 App**。
 Go 写网关，Java 写 Android 客户端，全部在本机运行，账号 Cookie 只存本机私有目录。
+
+**[📥 下载最新版 APK](https://github.com/xiaoyuaizaolian/doubao-agent/releases/latest/download/doubao-agent.apk)** · **[⭐ 点个 Star](https://github.com/xiaoyuaizaolian/doubao-agent/stargazers)**
 
 > **界面致谢**：界面设计与交互风格参考了 WorkBuddy 等开源 AI 助手项目（腾讯开源 Octop/WorkBuddy 生态，MIT），本项目的 Android 界面与网关代码为独立实现，未复制其源码。
 
