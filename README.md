@@ -47,6 +47,18 @@ Android App (Java, arm64)
    - Base URL：`http://127.0.0.1:7865/v1`
    - API Key：App 首页显示的 `sk-...`
 
+## 致谢与相关项目
+
+本项目站在开源社区的肩膀上，以下项目在协议研究与设计思路上给了重要参考（排名不分先后）：
+
+- [wangchuxiaoji-oss/doubao2api](https://github.com/wangchuxiaoji-oss/doubao2api) — 豆包客户端 API 逆向与 OpenAI 兼容多模态能力
+- [SeiShonagon520/doubao2api](https://github.com/SeiShonagon520/doubao2api) — 基于本地浏览器运行时的豆包网页端 API 桥接
+- [yyydsz/doubao2api](https://github.com/yyydsz/doubao2api) — Go 实现的豆包工作模式 → OpenAI 兼容网关
+- [3294798852/doubao-work-gateway](https://github.com/3294798852/doubao-work-gateway) — 豆包工作跨平台网关与设备上下文协议
+- WorkBuddy / 腾讯开源 Octop 生态 — 界面风格参考
+
+与上述项目相比，本项目的侧重点是**手机端一体化**：Go 网关以 native so 形式运行在 Android App 内，配合原生客户端、自适应稳定性引擎与自动保活，开箱即用、无需服务器。
+
 ## 构建
 
 需要 JDK 21、Go 1.22、Android SDK（build-tools 35.0.0、android-13 platform）、aapt2、zipalign。
