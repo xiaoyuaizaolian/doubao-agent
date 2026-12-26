@@ -3458,7 +3458,7 @@ public class MainActivity extends Activity {
             String ver = "";
             try {
                 HttpURLConnection c = (HttpURLConnection) new URL(
-                        "https://api.github.com/repos/xiaoyuaizaolian/dsh-go-plugins/releases/latest").openConnection();
+                        "https://api.github.com/repos/xiaoyuaizaolian/doubao-agent/releases/latest").openConnection();
                 c.setRequestProperty("User-Agent", "doubao-agent");
                 c.setRequestProperty("Accept", "application/vnd.github+json");
                 c.setConnectTimeout(8000);
